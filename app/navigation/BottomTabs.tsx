@@ -7,7 +7,7 @@ import Profile from "../screens/profile/Profile";
 import Shop from "../screens/shop/Shop";
 import UpLoad from "../screens/upload/UpLoad";
 
-const Tap = createBottomTabNavigator();
+const Tap: any = createBottomTabNavigator();
 function BottomTabs() {
   return (
     <NavigationContainer>
@@ -18,7 +18,7 @@ function BottomTabs() {
             backgroundColor: "#fff",
             height: 60,
           },
-          tabBarActiveTintColor: "#000",
+          tabBarActiveTintColor: "# FFFAF0",
           tabBarInactiveTintColor: "#a0a0a0",
           tabBarIcon: ({ color, size, focused }) => {
             let iconName;
@@ -31,7 +31,7 @@ function BottomTabs() {
             } else if (route.name === "Upload") {
               iconName = "add-circle";
               iconSize = 50;
-              iconColor = "#000";
+              iconColor = "#fff";
             } else if (route.name === "Mailbox") {
               iconName = focused ? "chatbubble" : "chatbubble-outline";
             } else if (route.name === "Profile") {
